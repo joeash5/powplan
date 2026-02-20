@@ -1,0 +1,73 @@
+{
+  "expo": {
+    "name": "PowPlan",
+    "slug": "powplan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "backgroundColor": "#FAFBFC",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.powplan.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "PowPlan needs your location to show your position on the map during trips.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "PowPlan needs your location to track your position even when the app is in the background during active trips.",
+        "NSLocationAlwaysUsageDescription": "PowPlan needs your location to track your position even when the app is in the background during active trips.",
+        "NSPhotoLibraryUsageDescription": "PowPlan needs access to your photo library to upload an avatar image for your map icon.",
+        "UIBackgroundModes": [
+          "location",
+          "remote-notification"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#007AFF"
+      },
+      "package": "com.powplan.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow PowPlan to use your location even when the app is in the background during active trips."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#ffffff",
+          "sounds": []
+        }
+      ],
+      [
+        "@rnmapbox/maps",
+        {
+          "RNMapboxMapsDownloadToken": "YOUR_MAPBOX_DOWNLOAD_TOKEN"
+        }
+      ],
+      "expo-router",
+      "expo-dev-client"
+    ],
+    "scheme": "powplan",
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
